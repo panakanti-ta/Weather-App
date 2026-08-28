@@ -1,0 +1,10 @@
+{
+  "name": "Weather & Activity Planner",
+  "description": "Live weather forecast with Open-Meteo API, instant city search, hourly UV & humidity trends, 7-day outlook, and smart daily activity planning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
